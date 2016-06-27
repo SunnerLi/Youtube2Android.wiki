@@ -11,4 +11,6 @@ There're lots of app can play the music. But if you reformat your phone, all of 
     
 Usage     
 -------------------------
-1
+1. find the YouTube music URL that you want to download, and copy past to musicPath.txt **line by line**    
+2. connect with your phone by USB line    
+3. ```./downloadMusic.sh```    
