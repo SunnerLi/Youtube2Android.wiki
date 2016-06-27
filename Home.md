@@ -15,3 +15,8 @@ Usage
 1. find the YouTube music URL that you want to download, and copy past to musicPath.txt **line by line**    
 2. connect with your phone by USB line    
 3. ```./downloadMusic.sh```    
+    
+    
+Notice    
+-------------------------
+* If you didn't seen the song that have sent to your phone, try to reboot your phone!
