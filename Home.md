@@ -1,7 +1,5 @@
 ## Youtube2Android   
 
-Abstract    
--------------------------
 This project can download the specific music into the android folder. 
 
 Motivation    
