@@ -8,7 +8,7 @@ Usage
 -------------------------
 1. connect with your phone by USB line    
 2. ```python main.py```    
-3. choose '2' to add the new song, and choose '4' and '6' to download the song and push into the phone with order
+3. choose `2` to add the new song, and choose `4` and `6` to download the song and push into the phone with order
       
       
 Notice    
