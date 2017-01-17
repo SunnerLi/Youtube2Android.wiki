@@ -14,3 +14,8 @@ There're lots of app can play the music. But if you reformat your phone, all of 
 Usage     
 -------------------------
 There're two edition that you can use. I especially recommend the python version that It can show the detail of the songs. Enter the folder to see the detail.    
+
+
+Notice    
+-------------------------
+* Run install.sh to install **first** whether you want to use python version or shell version
