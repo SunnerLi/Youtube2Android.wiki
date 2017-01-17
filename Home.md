@@ -1,6 +1,6 @@
 Youtube2Android   
 ========
-[![Packagist](https://img.shields.io/badge/Stable-1.0.0-brightgreen.svg)]()</br>   
+[![Packagist](https://img.shields.io/badge/Version-0.0.2-brightgreen.svg)]()</br>   
 
 This project can download the specific music into the android folder.   
        
