@@ -1,5 +1,6 @@
 Youtube2Android   
 ========
+[![Packagist](https://img.shields.io/badge/Stable-1.0.0-brightgreen.svg)]()</br>   
 
 This project can download the specific music into the android folder.   
        
@@ -12,11 +13,4 @@ There're lots of app can play the music. But if you reformat your phone, all of 
     
 Usage     
 -------------------------
-1. find the YouTube music URL that you want to download, and copy past to musicPath.txt **line by line**    
-2. connect with your phone by USB line    
-3. ```./downloadMusic.sh```    
-    
-    
-Notice    
--------------------------
-* If you didn't seen the song that have sent to your phone, try to reboot your phone!
+There're two edition that you can use. I especially recommend the python version that It can show the detail of the songs. Enter the folder to see the detail.    
